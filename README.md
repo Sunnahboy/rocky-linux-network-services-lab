@@ -24,7 +24,7 @@ A step-by-step documentation of setting up, configuring, and testing core Linux 
 8. **Troubleshooting & Errors** — Key errors encountered during setup (e.g., `dhcpd` failure, `httpd` restart errors, TLS key loading issues, SMTP connection refused) and how they were resolved.
 
 ## Repository Contents
-- `https://docs.google.com/document/d/1d0xfZ4WOkEB1PRxK9vIgxWlP0S5XWfLVyoVomDAGTGk/edit?usp=sharing` 
+- [Full Documentation (Google Docs)](https://docs.google.com/document/d/1d0xfZ4WOkEB1PRxK9vIgxWlP0S5XWfLVyoVomDAGTGk/edit?usp=sharing) 
 
 ## Notes
 This guide is intended as a lab/assignment reference. Remember to update IP addresses, hostnames, and credentials to match your own local environment before reproducing the steps.
