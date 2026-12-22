@@ -3,7 +3,9 @@
 
 A step-by-step documentation of setting up, configuring, and testing core Linux network services in a virtualized lab environment using **Rocky Linux 9** (Server) and **Ubuntu** (Client) on **VirtualBox**.
 
-![Lab Network Topology](images/topology.png)
+
+<img width="607" height="297" alt="image" src="https://github.com/user-attachments/assets/7025bd16-c1bd-4d2d-8ed8-7f172f876685" />
+
 
 ## Lab Environment
 * **Hypervisor:** Oracle VirtualBox
